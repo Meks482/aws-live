@@ -1,7 +1,7 @@
-customhost = "database-1.chauwtk5goof.us-east-1.rds.amazonaws.com"
-customuser = "aws_user"
-custompass = "Bait3273"
+customhost = "employee.cnuyejcmbtum.us-east-1.rds.amazonaws.com"
+customuser = "aw_admin"
+custompass = "admin123"
 customdb = "employee"
-custombucket = "lowchoonkeat-employee1"
-customregion = "us-east-1"
+custombucket = "chanzhenxun-employee"
+customregion = "us-east-1b"
 
